@@ -10,7 +10,7 @@ Dated, sourced checks of marketing and product claims. Each page rates the claim
 
 ## Ratings
 
-**True** · **Misleading** (accurate but framed to mislead) · **Missing context** · **Unproven** (no evidence offered) · **Unverified** (not checked) · **Opinion** · **False**
+**True** · **Misleading** (accurate but framed to mislead) · **Missing context** · **Unproven** (no evidence offered) · **Unverified** (not checked) · **Stated, not checked** · **Contradicted by own terms** · **Opinion** · **False**
 
 ## Method
 

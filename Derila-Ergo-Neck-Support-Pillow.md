@@ -12,7 +12,7 @@
 | "Cooling technology" | **Unverified** | The page describes "a cooling cover made from breathable, moisture-wicking materials" but names no fabric and gives no test. |
 | Memory foam, "CertiPUR-US® certified" | **Stated, not checked** | The page lists "100% Polyurethane (memory foam), CertiPUR-US® certified". This page did not check the certification with CertiPUR-US. |
 | "Usually shipped within 24 hours" | **Contradicted by own terms** | Terms 5.1: orders are processed in 1 to 3 business days, then delivered in 4 to 14 business days. Terms 1.7 and 3.4 say most goods are made in and may ship from China. |
-| Sold as a "sleep apnea pillow" (some third-party ad pages) | **False as a medical claim** | A pillow is not a treatment for sleep apnea. This claim appears on affiliate pages, not on the product page checked. |
+| Sold as a "sleep apnea pillow" (reported on third-party ad pages) | **Contradicted by own terms** | The seller's own product FAQ says the pillow "is not a medical product" and Terms 2.6 say the goods are not designed to replace medicine or treatment. The "sleep apnea" framing is reported by the MalwareTips analysis (sources below) on affiliate pages; this check did not view those pages. |
 
 ## Who sells it
 
@@ -20,22 +20,22 @@ Terms of Service 1.1 name the operator as **EcomLT LLC**, 354 Downs Blvd, Suite 
 
 ## What others report
 
-- Trustpilot reviews of the brand are mostly negative. They report delivered items that differ from the photos, missed delivery dates and difficult returns. These are individual reports, not a verified sample.
+- Trustpilot reviews listed under derila.eu (the brand's EU site, a different storefront from derilashop.com) are mostly negative. They report delivered items that differ from the photos, missed delivery dates and difficult returns. These are individual reports, not a verified sample.
 - Most "review" pages found by search are affiliate or template pages (form builders, newsletters, placeholder project pages) that link back to the store. Treat them as advertising.
 
 ## Practical advice
 
-A contoured memory-foam pillow is a reasonable thing to try for neck comfort. Similar butterfly-shaped pillows are widely sold for about $30 to $50 [not verified on this page]. Buy from a retailer whose returns accept a used pillow. Check the CertiPUR-US claim, and look for a removable, washable cover.
+A contoured memory-foam pillow is a reasonable thing to try for neck comfort. Compare the effective per-pillow price above with other retailers before buying (no competitor price was checked here). Buy from a retailer whose returns accept a used pillow. Check the CertiPUR-US claim, and look for a removable, washable cover.
 
 ## Sources
 
 - Product page: https://derilashop.com/products/neck-support-pillow (read 2026-10-22; bundle prices seen in a browser the same day)
 - Refund policy: https://derilashop.com/policies/refund-policy (read 2026-10-22)
 - Terms of Service, sections 1.1, 1.2, 1.7, 2.5, 2.6, 3.4, 3.8, 5.1 to 5.3, 6.1 to 6.7: https://derilashop.com/policies/terms-of-service (read 2026-10-22)
-- Store listing prices: https://derilashop.com/pages/contact (read 2026-10-22)
-- Trustpilot: https://ca.trustpilot.com/review/derila.eu
+- Product listings with "regular" and sale prices, shown on the store's contact page: https://derilashop.com/pages/contact (read 2026-10-22)
+- Trustpilot (derila.eu, the EU storefront): https://ca.trustpilot.com/review/derila.eu
 - Marketing-funnel analysis: https://malwaretips.com/blogs/derila-ergo-sleep-apnea-pillow-scam-or-legit-read-this-now/
 
-Each claim was checked against the seller's own pages by two independent readers.
+Each claim was checked against the seller's own pages twice: once by the author, then by a separate verification pass that re-read every cited section and corrected several statements before publishing.
 
 *Ratings:* **True**, **Misleading** (literally accurate, but framed to mislead), **Missing context**, **Unproven** (no evidence offered), **Unverified** (not checked), **Stated, not checked**, **Contradicted by own terms**, **Opinion**, **False**. Prices and terms change; this page records what the sources said on the date checked.
